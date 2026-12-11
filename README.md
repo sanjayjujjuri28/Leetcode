@@ -111,6 +111,7 @@
 | [0231-power-of-two](https://github.com/sanjayjujjuri28/Leetcode/tree/main/0231-power-of-two/) | Easy |
 | [1386-cinema-seat-allocation](https://github.com/sanjayjujjuri28/Leetcode/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1684-count-the-number-of-consistent-strings](https://github.com/sanjayjujjuri28/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/sanjayjujjuri28/Leetcode/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/sanjayjujjuri28/Leetcode/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
