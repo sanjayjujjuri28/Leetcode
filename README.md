@@ -107,6 +107,7 @@
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0231-power-of-two](https://github.com/sanjayjujjuri28/Leetcode/tree/main/0231-power-of-two/) | Easy |
 | [1386-cinema-seat-allocation](https://github.com/sanjayjujjuri28/Leetcode/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1684-count-the-number-of-consistent-strings](https://github.com/sanjayjujjuri28/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/sanjayjujjuri28/Leetcode/tree/main/2351-first-letter-to-appear-twice/) | Easy |
@@ -162,6 +163,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/sanjayjujjuri28/Leetcode/tree/main/0002-add-two-numbers/) | Medium |
+| [0231-power-of-two](https://github.com/sanjayjujjuri28/Leetcode/tree/main/0231-power-of-two/) | Easy |
 | [0263-ugly-number](https://github.com/sanjayjujjuri28/Leetcode/tree/main/0263-ugly-number/) | Easy |
 | [1927-sum-game](https://github.com/sanjayjujjuri28/Leetcode/tree/main/1927-sum-game/) | Medium |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/sanjayjujjuri28/Leetcode/tree/main/2269-find-the-k-beauty-of-a-number/) | Easy |
@@ -179,6 +181,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/sanjayjujjuri28/Leetcode/tree/main/0002-add-two-numbers/) | Medium |
+| [0231-power-of-two](https://github.com/sanjayjujjuri28/Leetcode/tree/main/0231-power-of-two/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
